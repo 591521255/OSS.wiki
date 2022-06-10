@@ -1,4 +1,4 @@
-1. The problem area that your software is researching or a technology or technologies that you might want to explore:
+1. The problem area that your software is researching or a technology or technologies that you might want to explore.
 
 
 I'm thinking about doing a project use Text-to-Speech (TTS) Engine or 3-D modeling. Text-to-speech API can create a interface to interact with human generated conventional recorded phone messages. 3-D modeling is blender like engine for user to build 3-D model.
