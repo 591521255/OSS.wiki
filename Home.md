@@ -40,4 +40,4 @@ The MVC is almost entirely done, and the goal is to complete the MVC by this sem
 
 
 Friday 07/29/2022
-The front end of MVC was updated this week, and the Matrix 4x4 was changed and COLMAP sfm testing output is ongoing .
+The front end of MVC was updated this week, and the Matrix 4x4 was changed and COLMAP sfm testing output is ongoing.
