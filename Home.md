@@ -24,20 +24,25 @@ The user is designing a physical object with 3 dimensions. And perfect it in the
 Term Project Progress Updates
 
 Friday 07/15/2022 
+
 This week, I finished the project proposal and the team thought of possible web ideas. We may end up going with a shorter run time, and I found out that the nerf.live and COLMAP is open source.
 
 
 Tuesday 07/19/2022 
+
 We finalized the Neural Radiance Fields idea to involve web app. I began looking for the initial skeletons for these contracts, and the team discussed ideas for front end implementation and design.
 
 
 Friday 07/22/2022 
+
 More work has been completed on web and front end design, and more  have been created for the web. It is expected that the landing page and basis for the web will be completed over the next few weeks.
 
 
 Tuesday 07/26/2022 
+
 The MVC is almost entirely done, and the goal is to complete the MVC by this semester. The front end work is still ongoing.
 
 
 Friday 07/29/2022
+
 The front end of MVC was updated this week, and the Matrix 4x4 was changed and COLMAP sfm testing output is ongoing.
