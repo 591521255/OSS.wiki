@@ -21,7 +21,18 @@ The user is designing a physical object with 3 dimensions. And perfect it in the
 
 
 
+
+
+
+
+
+
+
+
+
 Term Project Progress Updates
+
+
 
 Friday 07/15/2022 
 
