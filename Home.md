@@ -41,29 +41,35 @@ This week, I finished the project proposal and the team thought of possible web 
 
 Tuesday 07/19/2022 
 
-We finalized the Neural Radiance Fields idea to involve web app. I began looking for the initial skeletons for these contracts, and the team discussed ideas for front end implementation and design.
 
 
 Friday 07/22/2022 
 
-More work has been completed on web and front end design, and more  have been created for the web. It is expected that the landing page and basis for the web will be completed over the next few weeks.
+We finalized the Neural Radiance Fields idea to involve web app. I began looking for the initial skeletons for these contracts, and the team discussed ideas for front end implementation and design.
+
+
+
 
 
 Tuesday 07/26/2022 
 
-The MVC is almost entirely done, and the goal is to complete the MVC by this semester. The front end work is still ongoing.
+
 
 
 Friday 07/29/2022
-
-The front end of MVC was updated this week, and the Matrix 4x4 was changed and COLMAP sfm testing output is ongoing.
+Some work has been completed on web and front end design, and more issue have been created for the web. It is expected that the landing page and basis for the web will be completed over the next few weeks.
 
 Tuesday 08/02/2022 
 
 Friday 08/05/2022 
+Looking into MVC in communicating with rabbitmq, and the goal is to run the vidtonerf by this week. The front end work is still ongoing.
+
 
 Tuesday 08/09/2022 
 
+
 Friday 08/12/2022 
+The front end home page was in progress this week, and many back-end is changing like Matrix 4x4 was changed and COLMAP sfm testing output is ongoing.
 
 Tuesday 8/16/2022
+
